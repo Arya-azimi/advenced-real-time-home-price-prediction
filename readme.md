@@ -175,16 +175,6 @@ streamlit run app.py
 
 ---
 
-# 📷 Dashboard Preview
-
-Add your dashboard screenshots here.
-
-Example:
-
-```bash
-screenshots/dashboard.png
-```
-
 ---
 
 # 🔮 Future Improvements
